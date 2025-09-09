@@ -4,22 +4,20 @@ body {
     font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
     text-align: center;
     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-/* .container {
+
+.container {
     background: white;
-    max-width: 80%;
-    margin: auto;
+    max-width: 100%;
     border: 3px solid black;
     border-radius: 10px;
-} */
- .container {
-    background: white;
-    max-width: 80%;
-    margin: auto;
-    border: 3px solid black;
-    border-radius: 10px;
-    height: 100vh;
+    padding: 20px;
+    width: 300px;
+    /* space inside */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -59,4 +57,3 @@ button {
 #save-el {
     font-weight: bold;
 }
-
